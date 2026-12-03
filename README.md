@@ -68,7 +68,7 @@ When this operational payload is sent, CoCreate registers it, processes the nest
 
 ```json
 {
-  "method": "object.create",
+  "execute": "object.create",
   "storage": ["auroradb", "mongodb", "qdrant"], // Array of storages to store in parallel!
   "database": "sales_analytics",
   "array": "order_events",
@@ -123,7 +123,7 @@ Querying Aurora uses the exact same MongoDB-style filter syntax. The query below
 
 ```json
 {
-  "method": "object.read",
+  "execute": "object.read",
   "storage": "auroradb",
   "database": "sales_analytics",
   "array": "order_events",
