@@ -1,3 +1,19 @@
+# [3.0.0](https://github.com/CoCreateJS/auroradb/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([a0335f3](https://github.com/CoCreateJS/auroradb/commit/a0335f3e7a90c48cca2d425c39ff3bc9abcec9ea))
+
+
+### Bug Fixes
+
+* standardize execute database payloads ([17fcb1e](https://github.com/CoCreateJS/auroradb/commit/17fcb1ead8a8f2a0e92d2e043710ee4930c1c849))
+* update server dependencies and database behavior ([8d8d714](https://github.com/CoCreateJS/auroradb/commit/8d8d71439065d42441ebeb93a9228c8a4f692fd8))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/auroradb/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
