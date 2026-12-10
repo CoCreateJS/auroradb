@@ -1,3 +1,10 @@
+## [3.0.2](https://github.com/CoCreateJS/auroradb/compare/v3.0.1...v3.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* update CoCreate dependency ranges ([baa1904](https://github.com/CoCreateJS/auroradb/commit/baa1904cef616548f2a798fbc61ef6195c164f4d))
+
 ## [3.0.1](https://github.com/CoCreateJS/auroradb/compare/v3.0.0...v3.0.1) (2026-12-10)
 
 
